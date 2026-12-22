@@ -108,7 +108,7 @@ derive and facet's derive each read only their own attributes:
 
 ```rust,no_run,noplayground
 // Rust
-{{#include ../../../examples/counter-middleware/shared/src/app.rs:event}}
+{{#include ../../../examples/counter-routing/shared/src/app.rs:event}}
 ```
 
 In this example, `Set`, `Update`, and `UpdateBy` are internal events:
